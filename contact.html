@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – Kit</title>
+  <meta name="description" content="Meet Anna Hansen, founder of Kit.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Kantumruy+Pro:ital,wght@0,300;0,400;0,600;1,400;1,500&family=League+Spartan:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="contact-header">
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open menu">
+    <label for="menu-toggle" class="menu-button" aria-hidden="true">
+      <img src="assets/menu.svg" width="54" height="28" alt="">
+    </label>
+    <nav class="menu-panel" aria-label="Menu">
+      <label for="menu-toggle" class="menu-panel__close" title="Close menu"><span><img src="assets/menu-close.svg" width="43" height="43" alt=""></span></label>
+      <a class="menu-panel__link menu-panel__link--about" href="index.html#about">About</a>
+      <a class="menu-panel__link menu-panel__link--services" href="index.html#journey">Services</a>
+      <a class="menu-panel__link menu-panel__link--work" href="more-work.html">Work</a>
+      <a class="menu-panel__social menu-panel__social--linkedin" href="#" title="LinkedIn"><img src="assets/icon-linkedin.svg" width="100" height="100" alt="LinkedIn"></a>
+      <a class="menu-panel__social menu-panel__social--instagram" href="#" title="Instagram"><span class="menu-panel__vec" style="inset:23.04% 22.75% 23.12% 22.76%"><span class="menu-panel__vecbox" style="inset:-2.79% -2.75%"><img src="assets/icon-instagram-1.svg" alt=""></span></span><span class="menu-panel__vec" style="inset:35.69% 33.13% 31.88% 23.09%"><span class="menu-panel__vecbox" style="inset:-4.63% -3.43% -4.62% -3.43%"><img src="assets/icon-instagram-2.svg" alt=""></span></span><span class="menu-panel__vec" style="inset:43.47% 41.56% 40.64% 45.14%"><span class="menu-panel__vecbox" style="inset:-9.44% -11.28% -9.45% -11.28%"><img src="assets/icon-instagram-3.svg" alt=""></span></span><span class="menu-panel__vec" style="inset:44.12% 23.4% 55.56% 67.84%"><span class="menu-panel__vecbox" style="inset:-462.68% -17.13% -462.66% -17.13%"><img src="assets/icon-instagram-4.svg" alt=""></span></span><span class="menu-panel__vec" style="inset:34.34% 30.05% 65.23% 69.95%"><span class="menu-panel__vecbox" style="inset:-348.03% -1.5px"><img src="assets/icon-instagram-5.svg" alt=""></span></span></a>
+      <a class="menu-panel__cta" href="contact.html">Start conversation</a>
+    </nav>
+
+    <img class="contact-header__scrollbar" src="assets/line-vertical-700.svg" width="700" height="5" alt="">
+
+    <a href="index.html" class="mw-header__logo" aria-label="Kit – back to the front page">
+      <img src="assets/kit-logo.svg" width="80" height="80" alt="Kit">
+    </a>
+  </header>
+
+  <!-- ============ ANNA ============ -->
+  <main class="anna">
+    <div class="anna__text">
+      <h1 class="anna__title">HI, I’m <span class="anna__name">Anna<img class="anna__scribble" src="assets/scribble-circle.svg" width="369" height="166" alt=""></span></h1>
+
+      <div class="anna__body">
+        <h2>Anna Hansen - Founder</h2>
+        <p>With a background spanning brand, product and production, Anna has always been interested in what happens between an idea and the final product.</p>
+        <p>Her experience with companies such as Nilfisk, GN Group and LEGO has given her insight into the challenges of <span class="anna__underline">turning creative ideas into something real.</span></p>
+        <p>That experience became the foundation for Kit - a company created to bring strategy, design and production closer together.</p>
+      </div>
+
+      <!-- Destination not decided yet -->
+      <a href="#" class="btn anna__contact">Contact</a>
+    </div>
+
+    <div class="anna__photo anna__photo--soon">
+      <img src="assets/anna-shape.svg" width="470" height="470" alt="">
+      <p class="anna__soon">Picture of Anna coming soon</p>
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer footer--contact">
+    <div class="footer__inner">
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4>Kit</h4>
+          <a href="contact.html">About Kit</a>
+          <a href="#">Instagram</a>
+          <a href="#">Linkedin</a>
+          <a href="index.html#faq">FAQ</a>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <a href="mailto:hello@kit.com" class="footer__mail">hello@kit.com</a>
+        </div>
+        <div class="footer__col">
+          <h4>Help</h4>
+          <a href="#">Terms &amp; conditions</a>
+          <a href="#">Privacy policy</a>
+          <a href="#">Cookie policy</a>
+        </div>
+      </div>
+      <img class="footer__logo" src="assets/kit-logo.svg" width="481" height="481" alt="Kit" loading="lazy">
+    </div>
+  </footer>
+
+</body>
+</html>
